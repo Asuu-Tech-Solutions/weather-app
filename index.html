@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather_App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+   <div class="app">
+  <div class="header">
+    <h1>🌤️ Weather App</h1>
+    <p>Live weather - No API Key Needed</p>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city e.g. Nairobi, London, Lagos..." />
+    <button id="searchBtn">🔍</button>
+    <button id="locBtn" title="Use my location">📍</button>
+  </div>
+
+  <div id="loading">⏳ Loading weather...</div>
+  <div id="error"></div>
+
+  <div class="current" id="current">
+    <div class="city-name" id="cityName">Nairobi</div>
+    <div class="country" id="country">Kenya</div>
+    <div class="weather-icon" id="weatherIcon">☀️</div>
+    <div class="temp-big"><span id="temp">24</span>°C</div>
+    <div class="condition" id="condition">Clear Sky</div>
+    <div style="margin-top:5px;color:#888;font-size:13px">Feels like <b id="feelsLike">25°C</b> • <span id="dateNow"></span></div>
+             <div class="details">
+      <div class="card"><span>💧 Humidity</span><b id="humidity">60%</b></div>
+      <div class="card"><span>💨 Wind</span><b id="wind">12 km/h</b></div>
+      <div class="card"><span>🌡️ High / Low</span><b id="highLow">26° / 18°</b></div>
+      <div class="card"><span>👁️ Visibility</span><b id="visibility">10 km</b></div>
+    </div>
+  </div>
+
+  <div class="forecast" id="forecast">
+    <h3>📅 7-Day Forecast</h3>
+    <div class="forecast-list" id="forecastList"></div>
+  </div>
+
+  <div class="footer">Powered by Open-Meteo API • Free & No Key</div>
+  <div class="footer">Author : Asuu_Tech Soln.</div>
+</div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

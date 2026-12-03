@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+body {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+.app {
+  background: rgba(255, 255, 255, 0.95);
+  width: 100%;
+  max-width: 480px;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  margin-top: 20px;
+}
+.header {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  padding: 25px;
+  text-align: center;
+  color: white;
+}
+.header h1 {
+  font-size: 28px;
+}
+.header p {
+  opacity: 0.9;
+  font-size: 13px;
+  margin-top: 4px;
+}
+.search-box {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+#cityInput {
+  flex: 1;
+  padding: 13px 15px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+}
+#cityInput:focus {
+  border-color: #4facfe;
+}
+#searchBtn {
+  background: #4facfe;
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+}
+#locBtn {
+  background: #eee;
+  border: none;
+  padding: 13px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+#loading {
+  text-align: center;
+  padding: 10px;
+  color: #4facfe;
+  font-weight: 700;
+  display: none;
+}
+#error {
+  text-align: center;
+  background: #ffe0e0;
+  color: #d63031;
+  padding: 12px;
+  margin: 0 20px;
+  border-radius: 10px;
+  display: none;
+}
+.current {
+  padding: 10px 20px 20px;
+  text-align: center;
+  display: none;
+}
+.city-name {
+  font-size: 24px;
+  font-weight: 700;
+}
+.country {
+  font-size: 13px;
+  color: #888;
+}
+.temp-big {
+  font-size: 72px;
+  font-weight: 800;
+  color: #2d3436;
+  line-height: 1;
+  margin: 10px 0;
+}
+.condition {
+  font-size: 18px;
+  color: #636e72;
+  text-transform: capitalize;
+}
+.weather-icon {
+  font-size: 70px;
+  margin: 5px 0;
+}
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+.card {
+  background: #f1f6ff;
+  padding: 14px;
+  border-radius: 15px;
+  text-align: left;
+}
+.card span {
+  font-size: 12px;
+  color: #888;
+  text-transform: uppercase;
+}
+.card b {
+  display: block;
+  font-size: 18px;
+  margin-top: 3px;
+  color: #2d3436;
+}
+.forecast {
+  padding: 0 20px 20px;
+  display: none;
+}
+.forecast h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+.forecast-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 5px;
+}
+.day-card {
+  background: #f8f9ff; min-width: 95px; padding: 12px; border-radius: 15px; text-align: center; border: 1px solid #eee;
+}
+.day-card .d {
+  font-size: 12px;
+  font-weight: 700;
+  color: #555;
+}
+.day-card .icon {
+  font-size: 28px;
+  margin: 8px 0;
+}
+.day-card .t {
+  font-size: 14px;
+  font-weight: 700;
+}
+.day-card .t small {
+  color: #888;
+  font-weight: 400;
+}
+.footer {
+  text-align: center; padding: 12px; font-size: 11px; color: #aaa; border-top: 1px solid #eee;
+}
